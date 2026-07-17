@@ -273,6 +273,7 @@
           winbar = {
             enable = true;
           };
+          auto_scroll = false;
         };
       };
 
