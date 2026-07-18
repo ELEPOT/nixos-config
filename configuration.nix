@@ -358,6 +358,7 @@
     affinity-v3
     hotspot
     moonlight
+    antigravity
   ];
 
   environment.variables = {
