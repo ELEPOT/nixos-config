@@ -334,6 +334,7 @@
     osu-lazer-bin
     libreoffice-unwrapped
     rPackages.affinity
+    spotify
 
     keymapper
     xdg-desktop-portal
