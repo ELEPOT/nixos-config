@@ -294,10 +294,6 @@
       };
     };
 
-    extraPlugins = with pkgs.vimPlugins; [
-      vim-be-good
-    ];
-
     withRuby = true;
     withPython3 = true;
   };
