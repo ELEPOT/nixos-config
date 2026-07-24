@@ -277,8 +277,6 @@
     ripgrep
     nix-ld
     gt5
-    gnumake
-    libcxx
 
     # tui
     opencode
@@ -297,7 +295,6 @@
     mumble
     appeditor
     mpv-unwrapped
-    gdtoolkit_4
     proton-vpn
     audacity
     gnome-software
@@ -333,8 +330,6 @@
     gnomeExtensions.advanced-alttab-window-switcher
     gnomeExtensions.paperwm
     # dev
-    (gcc // {meta.priority = 1;})
-    nodejs_24
     faudio
     alsa-lib
     mission-center
