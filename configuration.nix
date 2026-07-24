@@ -276,6 +276,7 @@
     exfatprogs
     ripgrep
     nix-ld
+    gt5
 
     # tui
     opencode
