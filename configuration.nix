@@ -278,6 +278,7 @@
     nix-ld
     gt5
     gnumake
+    libcxx
 
     # tui
     opencode
