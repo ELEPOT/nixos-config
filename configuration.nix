@@ -277,6 +277,7 @@
     ripgrep
     nix-ld
     gt5
+    gnumake
 
     # tui
     opencode
