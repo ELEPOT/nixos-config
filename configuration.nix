@@ -306,7 +306,8 @@
     openutau
     reaper
     vital
-    godot
+    # godot
+    godot-mono
     #(blender.override {
     #  config.cudaSupport = true;
     #  config.rocmSupport = false;
@@ -340,6 +341,7 @@
     hotspot
     moonlight
     antigravity
+    dotnet-sdk
   ];
 
   environment.variables = {
