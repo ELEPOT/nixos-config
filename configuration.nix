@@ -306,7 +306,7 @@
     openutau
     reaper
     vital
-    # godot
+    godot
     godot-mono
     #(blender.override {
     #  config.cudaSupport = true;
