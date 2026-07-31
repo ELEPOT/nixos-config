@@ -342,6 +342,7 @@
     moonlight
     antigravity
     dotnet-sdk
+    qbittorrent
   ];
 
   environment.variables = {
