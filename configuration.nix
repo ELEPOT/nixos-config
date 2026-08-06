@@ -284,6 +284,7 @@
     # gui
     inputs.zen-browser.packages.${stdenv.hostPlatform.system}.default
     obsidian
+    libreoffice
     discord
     swayimg
     xeyes
