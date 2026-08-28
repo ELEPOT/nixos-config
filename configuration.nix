@@ -207,13 +207,13 @@
   users.users.elepot = {
     isNormalUser = true;
     description = "ELEPOT";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
   };
 
   users.users.guest = {
     isNormalUser = true;
     description = "guest";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
   };
 
   programs.nix-ld.enable = true;
