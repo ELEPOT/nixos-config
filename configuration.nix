@@ -319,6 +319,7 @@
     libreoffice-unwrapped
     rPackages.affinity
     spotify
+    eyedropper
 
     keymapper
     xdg-desktop-portal
