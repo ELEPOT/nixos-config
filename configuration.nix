@@ -313,10 +313,9 @@
     #  config.cudaSupport = true;
     #  config.rocmSupport = false;
     #})
-    inputs.blender-cuda.packages.${pkgs.system}.blender-with-cuda
+    # inputs.blender-cuda.packages.${pkgs.system}.blender-with-cuda
     krita
     osu-lazer-bin
-    libreoffice-unwrapped
     spotify
     eyedropper
 
@@ -335,12 +334,10 @@
     faudio
     alsa-lib
     mission-center
-    coolercontrol.coolercontrol-gui
     pavucontrol
     inkscape
     hotspot
     moonlight
-    antigravity
     dotnet-sdk
     qbittorrent
   ];
