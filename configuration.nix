@@ -84,29 +84,11 @@
     ];
 
     fontconfig = {
-      localConf = ''
-        <?xml version="1.0"?>
-        <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
-        <fontconfig>
-          <match target="pattern">
-            <test qual="any" name="family" compare="not_contains">
-              <string>mono</string>
-            </test>
-            <edit name="family" mode="prepend" binding="strong">
-                <string>NotoSansCJKTC</string>
-            </edit>
-            <edit name="family" mode="prepend" binding="strong">
-                <string>NotoSansCJKJP</string>
-            </edit>
-            <edit name="family" mode="prepend" binding="strong">
-                <string>NotoSansCJKSC</string>
-            </edit>
-            <edit name="family" mode="prepend" binding="strong">
-                <string>NotoSansCJKKR</string>
-            </edit>
-          </match>
-        </fontconfig>
-      '';
+      defaultFonts = {
+        serif = ["NotoSerifCJKTC" "NotoSerifCJKJP" "NotoSerifCJKKR" "NotoSerifCJKSC"];
+        sansSerif = ["NotoSansCJKTC" "NotoSansCJKJP" "NotoSansCJKKR" "NotoSansCJKSC"];
+        monospace = ["JetBrainsMonoNLNerdFontMono"];
+      };
     };
   };
 
