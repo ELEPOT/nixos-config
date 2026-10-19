@@ -19,7 +19,7 @@
   };
 
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.overlays = [inputs.affinity-nix.overlays.default];
+  nixpkgs.overlays = [];
 
   boot.loader.grub = {
     enable = true;
@@ -317,7 +317,6 @@
     krita
     osu-lazer-bin
     libreoffice-unwrapped
-    rPackages.affinity
     spotify
     eyedropper
 
@@ -339,7 +338,6 @@
     coolercontrol.coolercontrol-gui
     pavucontrol
     inkscape
-    affinity-v3
     hotspot
     moonlight
     antigravity
