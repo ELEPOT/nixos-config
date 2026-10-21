@@ -259,6 +259,7 @@
     ripgrep
     nix-ld
     gt5
+    jujutsu
 
     # tui
     opencode
