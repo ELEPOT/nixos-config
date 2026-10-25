@@ -323,6 +323,7 @@
     moonlight
     dotnet-sdk
     qbittorrent
+    qemu
   ];
 
   environment.variables = {
