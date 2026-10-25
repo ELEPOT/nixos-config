@@ -260,6 +260,7 @@
     nix-ld
     gt5
     jujutsu
+    qemu
 
     # tui
     opencode
@@ -323,7 +324,7 @@
     moonlight
     dotnet-sdk
     qbittorrent
-    qemu
+    virtualbox
   ];
 
   environment.variables = {
