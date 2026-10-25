@@ -184,19 +184,26 @@
 
   services.fwupd.enable = true;
 
+  virtualisation.libvirtd.enable = true;
+  virtualisation.spiceUSBRedirection.enable = true;
+
   virtualisation.docker.enable = true;
 
   users.users.elepot = {
     isNormalUser = true;
     description = "ELEPOT";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker" "libvirtd"];
   };
 
   users.users.guest = {
     isNormalUser = true;
     description = "guest";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker" "libvirtd"];
   };
+
+  users.groups.libvirtd.members = ["elepot"];
+
+  programs.virt-manager.enable = true;
 
   programs.nix-ld.enable = true;
 
@@ -338,9 +345,6 @@
     GSK_RENDERER = "ngl";
     GSETTINGS_SCHEMA_DIR = "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}/glib-2.0/schemas";
   };
-
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
 
   system.stateVersion = "25.11"; # Did you read the comment?
 }
