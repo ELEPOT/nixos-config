@@ -324,7 +324,6 @@
     moonlight
     dotnet-sdk
     qbittorrent
-    virtualbox
   ];
 
   environment.variables = {
@@ -339,6 +338,9 @@
     GSK_RENDERER = "ngl";
     GSETTINGS_SCHEMA_DIR = "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}/glib-2.0/schemas";
   };
+
+  virtualisation.virtualbox.host.enable = true;
+  virtualisation.virtualbox.host.enableExtensionPack = true;
 
   system.stateVersion = "25.11"; # Did you read the comment?
 }
