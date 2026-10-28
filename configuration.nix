@@ -277,7 +277,6 @@
     inputs.zen-browser.packages.${stdenv.hostPlatform.system}.default
     obsidian
     libreoffice
-    collabora-desktop
     discord
     swayimg
     xeyes
