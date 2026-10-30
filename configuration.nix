@@ -184,26 +184,26 @@
 
   services.fwupd.enable = true;
 
-  virtualisation.libvirtd.enable = true;
-  virtualisation.spiceUSBRedirection.enable = true;
+  # virtualisation.libvirtd.enable = true;
+  # virtualisation.spiceUSBRedirection.enable = true;
 
   virtualisation.docker.enable = true;
 
   users.users.elepot = {
     isNormalUser = true;
     description = "ELEPOT";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker" "libvirtd"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
   };
 
   users.users.guest = {
     isNormalUser = true;
     description = "guest";
-    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker" "libvirtd"];
+    extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
   };
 
-  users.groups.libvirtd.members = ["elepot"];
+  # users.groups.libvirtd.members = ["elepot"];
 
-  programs.virt-manager.enable = true;
+  # programs.virt-manager.enable = true;
 
   programs.nix-ld.enable = true;
 
