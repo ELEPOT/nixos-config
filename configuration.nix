@@ -269,6 +269,7 @@
     jujutsu
     qemu
     cdrkit
+    zip
 
     # tui
     opencode
