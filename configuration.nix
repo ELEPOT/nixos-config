@@ -25,6 +25,7 @@
   };
 
   nixpkgs.config.allowUnfree = true;
+  nixpkgs.config.cudaSupport = true;
   nixpkgs.overlays = [];
 
   boot.loader.grub = {
@@ -152,10 +153,6 @@
     autoStart = true;
     capSysAdmin = true;
     openFirewall = true;
-    package = pkgs.sunshine.override {
-      cudaSupport = true;
-      cudaPackages = pkgs.cudaPackages;
-    };
   };
 
   services.tailscale = {
@@ -308,11 +305,7 @@
     vital
     godot
     godot-mono
-    #(blender.override {
-    #  config.cudaSupport = true;
-    #  config.rocmSupport = false;
-    #})
-    # inputs.blender-cuda.packages.${pkgs.system}.blender-with-cuda
+    blender
     krita
     osu-lazer-bin
     spotify
