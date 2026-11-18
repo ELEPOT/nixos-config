@@ -4,6 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-master.url = "github:nixos/nixpkgs/master";
+    nixpkgs-cuda.url = "github:flox/nixpkgs/unstable";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -50,6 +51,7 @@
   outputs = {
     nixpkgs,
     nixpkgs-master,
+    nixpkgs-cuda,
     home-manager,
     ...
   } @ inputs: let
@@ -62,7 +64,15 @@
 
     pkgs-master = import nixpkgs-master {
       inherit system;
-      config = {allowunfree = true;};
+      config = {allowUnfree = true;};
+    };
+
+    pkgs-cuda = import nixpkgs-cuda {
+      inherit system;
+      config = {
+        allowUnfree = true;
+        cudaSupport = true;
+      };
     };
 
     functions = {
@@ -71,7 +81,7 @@
   in {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       inherit system;
-      specialArgs = {inherit inputs functions pkgs-master;};
+      specialArgs = {inherit inputs functions pkgs-master pkgs-cuda;};
       modules = [
         ./nixos-config/configuration.nix
         ./device-specific/hardware-configuration.nix
@@ -84,7 +94,7 @@
             useUserPackages = true;
             users.elepot = import ./nixos-config/home.nix;
             users.guest = import ./nixos-config/home-guest.nix;
-            extraSpecialArgs = {inherit inputs functions pkgs-master;};
+            extraSpecialArgs = {inherit inputs functions pkgs-master pkgs-cuda;};
           };
         }
       ];

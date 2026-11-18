@@ -2,6 +2,7 @@
   config,
   pkgs,
   pkgs-master,
+  pkgs-cuda,
   inputs,
   functions,
   ...
@@ -142,12 +143,7 @@
 
   programs.obs-studio = {
     enable = true;
-    # package = (
-    #   pkgs.obs-studio.override {
-    #     cudaSupport = true;
-    #   }
-    # );
-
+    package = pkgs-cuda.obs-studio;
     plugins = with pkgs.obs-studio-plugins; [
       advanced-scene-switcher
       obs-text-pthread

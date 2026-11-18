@@ -2,6 +2,7 @@
   config,
   pkgs,
   pkgs-master,
+  pkgs-cuda,
   system,
   inputs,
   functions,
@@ -25,7 +26,6 @@
   };
 
   nixpkgs.config.allowUnfree = true;
-  # nixpkgs.config.cudaSupport = true;
   nixpkgs.overlays = [];
 
   boot.loader.grub = {
@@ -307,7 +307,7 @@
     osu-lazer-bin
     spotify
     eyedropper
-    blender-bin
+    pkgs-cuda.blender
 
     keymapper
     xdg-desktop-portal
