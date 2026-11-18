@@ -171,8 +171,6 @@
     wireplumber.enable = true;
   };
 
-  # musnix.enable = true;
-
   security.rtkit.enable = true;
 
   services.udev.packages = with pkgs; [
@@ -187,8 +185,8 @@
 
   services.fwupd.enable = true;
 
-  # virtualisation.libvirtd.enable = true;
-  # virtualisation.spiceUSBRedirection.enable = true;
+  virtualisation.libvirtd.enable = true;
+  virtualisation.spiceUSBRedirection.enable = true;
 
   virtualisation.docker.enable = true;
 
@@ -204,9 +202,9 @@
     extraGroups = ["networkmanager" "wheel" "dialout" "audio" "uinput" "docker"];
   };
 
-  # users.groups.libvirtd.members = ["elepot"];
+  users.groups.libvirtd.members = ["elepot"];
 
-  # programs.virt-manager.enable = true;
+  programs.virt-manager.enable = true;
 
   programs.nix-ld.enable = true;
 
@@ -305,7 +303,6 @@
     vital
     godot
     godot-mono
-    blender
     krita
     osu-lazer-bin
     spotify
