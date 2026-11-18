@@ -307,7 +307,7 @@
     osu-lazer-bin
     spotify
     eyedropper
-    # (blender.override {cudaSupport = true;})
+    blender-bin
 
     keymapper
     xdg-desktop-portal
