@@ -12,10 +12,10 @@
   nix.settings = {
     experimental-features = ["nix-command" "flakes"];
     substituters = [
-      "https://cache.nixos-cuda.org"
+      "https://cache.flox.dev"
     ];
     trusted-public-keys = [
-      "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
+      "flox-cache-public-1:7F4OyH7ZCnFhcze3fJdfyXYLQw/aV7GEed86nQ7IsOs="
     ];
   };
 
@@ -307,7 +307,7 @@
     osu-lazer-bin
     spotify
     eyedropper
-    (blender.override {cudaSupport = true;})
+    # (blender.override {cudaSupport = true;})
 
     keymapper
     xdg-desktop-portal
