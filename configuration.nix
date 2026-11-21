@@ -274,6 +274,7 @@
     cdrkit
     zip
     libaacs
+    makemkv
 
     # tui
     opencode
