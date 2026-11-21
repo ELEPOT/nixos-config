@@ -292,7 +292,6 @@
     bc
     mumble
     appeditor
-    mpv-unwrapped
     proton-vpn
     audacity
     gnome-software

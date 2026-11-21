@@ -304,6 +304,18 @@
     };
   };
 
+  programs.mpv = {
+    enable = true;
+
+    package = (
+      pkgs.mpv-unwrapped.wrapper {
+        mpv = pkgs.mpv-unwrapped.override {
+          ffmpeg = pkgs.ffmpeg-full;
+        };
+      }
+    );
+  };
+
   programs.direnv = {
     enable = true;
     nix-direnv.enable = true;
