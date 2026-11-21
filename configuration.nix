@@ -273,6 +273,7 @@
     qemu
     cdrkit
     zip
+    libaacs
 
     # tui
     opencode
